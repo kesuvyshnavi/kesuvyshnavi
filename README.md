@@ -3,7 +3,8 @@
      Colors: #FF69B4  #EF93C4  #F8BBD0
      Repo name must be exactly: kesuvyshnavi  (same as username)
      Needs these files in the repo:
-       art/header-dark.png and art/header-light.png  (retro banner)
+       art/header-dark.png, art/header-light.png  (retro banner)
+       art/icons/*.svg                            (pink section icons)
        .github/workflows/snake.yml  (contribution snake)
      ============================================================ -->
 
@@ -37,20 +38,20 @@
 <br/>
 
 <!-- ===================== ABOUT ME (65% text / 35% image) ===================== -->
-<h2 align="center"><img src="https://api.iconify.design/lucide:user.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> About Me</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me</h2>
 
 <table>
   <tr>
     <td width="65%" valign="top">
       <ul>
-        <li><img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Third-year <b>Computer Science Engineering</b> student at <b>JNTUA College of Engineering, Anantapur</b></li>
-        <li><img src="https://api.iconify.design/lucide:laptop.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> I love turning ideas into working web applications and learning by shipping real things</li>
-        <li><img src="https://api.iconify.design/lucide:book-open.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Currently learning <b>Data Structures &amp; Algorithms</b></li>
-        <li><img src="https://api.iconify.design/lucide:target.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Looking for internships and entry-level roles in software and web development</li>
-        <li><img src="https://api.iconify.design/lucide:lightbulb.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Interested in <b>Web Development • AI • Open Source • SDE</b></li>
-        <li><img src="https://api.iconify.design/lucide:handshake.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Open to collaborate on <b>open-source projects</b></li>
-        <li><img src="https://api.iconify.design/lucide:map-pin.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Based in Ananthapur, Andhra Pradesh, India</li>
-        <li><img src="https://api.iconify.design/lucide:zap.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> Fun fact: I genuinely enjoy work that takes time. The more effort I put in, the more I love the result!</li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/graduation-cap.svg" width="18" height="18" align="absmiddle" alt="" /> Third-year <b>Computer Science Engineering</b> student at <b>JNTUA College of Engineering, Anantapur</b></li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/laptop.svg" width="18" height="18" align="absmiddle" alt="" /> I love turning ideas into working web applications and learning by shipping real things</li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/book-open.svg" width="18" height="18" align="absmiddle" alt="" /> Currently learning <b>Data Structures &amp; Algorithms</b></li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/target.svg" width="18" height="18" align="absmiddle" alt="" /> Looking for internships and entry-level roles in software and web development</li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/lightbulb.svg" width="18" height="18" align="absmiddle" alt="" /> Interested in <b>Web Development • AI • Open Source • SDE</b></li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/handshake.svg" width="18" height="18" align="absmiddle" alt="" /> Open to collaborate on <b>open-source projects</b></li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/map-pin.svg" width="18" height="18" align="absmiddle" alt="" /> Based in Ananthapur, Andhra Pradesh, India</li>
+        <li><img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/zap.svg" width="18" height="18" align="absmiddle" alt="" /> Fun fact: I genuinely enjoy work that takes time. The more effort I put in, the more I love the result!</li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
@@ -63,7 +64,7 @@
 ---
 
 <!-- ===================== TECH STACK (old design) ===================== -->
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> Tech Stack
+## <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/wrench.svg" width="26" height="26" align="absmiddle" alt="" /> Tech Stack
 
 ### Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -96,31 +97,29 @@
 ---
 
 <!-- ===================== FEATURED PROJECT (old design) ===================== -->
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
+## <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/rocket.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
 ### [Veridex](https://github.com/kesuvyshnavi/veridex)
 > **AI-Powered Startup Risk Assessment & Strategic Decision Support Platform**
 
 An AI-powered platform that helps founders validate startup ideas before spending money. It analyzes market size, competitors, risk, SWOT and feasibility, then uses a LangGraph agent to generate prioritized strategic recommendations, with secure accounts, a personal dashboard and exportable PDF reports.
 
-- <img src="https://api.iconify.design/lucide:layers.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> **Tech Stack:** HTML • CSS • JavaScript • Node.js • Express • PostgreSQL (Supabase) • Groq API • LangGraph.js • JWT & bcrypt • PDFKit • Render
-- <img src="https://api.iconify.design/mdi:github.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> **GitHub:** [kesuvyshnavi/veridex](https://github.com/kesuvyshnavi/veridex)
-- <img src="https://api.iconify.design/lucide:globe.svg?color=%23FF69B4" width="18" height="18" align="absmiddle" alt="" /> **Live Demo:** [veridex-ncjj.onrender.com](https://veridex-ncjj.onrender.com) *(hosted on a free tier, so the first load may take about 50 seconds)*
+- <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/layers.svg" width="18" height="18" align="absmiddle" alt="" /> **Tech Stack:** HTML • CSS • JavaScript • Node.js • Express • PostgreSQL (Supabase) • Groq API • LangGraph.js • JWT & bcrypt • PDFKit • Render
+- <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/github.svg" width="18" height="18" align="absmiddle" alt="" /> **GitHub:** [kesuvyshnavi/veridex](https://github.com/kesuvyshnavi/veridex)
+- <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/globe.svg" width="18" height="18" align="absmiddle" alt="" /> **Live Demo:** [veridex-ncjj.onrender.com](https://veridex-ncjj.onrender.com) *(hosted on a free tier, so the first load may take about 50 seconds)*
 
 <!-- To add another project later, copy the block above and update the details -->
 
 ---
 
 <!-- ===================== GITHUB STATS ===================== -->
-## <img src="https://api.iconify.design/lucide:trending-up.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
+## <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/trending-up.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=kesuvyshnavi&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakNum=F8BBD0&currStreakLabel=EF93C4&sideNums=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub Streak" />
   <br/><br/>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kesuvyshnavi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&ring_color=FF69B4&count_private=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kesuvyshnavi&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0" alt="Top Languages" />
-  <br/><br/>
- 
 </div>
 
 ---
@@ -129,7 +128,7 @@ An AI-powered platform that helps founders validate startup ideas before spendin
      Built by a GitHub Action (see .github/workflows/snake.yml).
      Run it once from the Actions tab so the "output" branch exists.
      ================================================================ -->
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> Contribution Snake
+## <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/activity.svg" width="26" height="26" align="absmiddle" alt="" /> Contribution Snake
 
 <div align="center">
   <picture>
@@ -142,7 +141,7 @@ An AI-powered platform that helps founders validate startup ideas before spendin
 ---
 
 <!-- ===================== CONNECT ===================== -->
-## <img src="https://api.iconify.design/lucide:send.svg?color=%23FF69B4" width="26" height="26" align="absmiddle" alt="" /> Connect With Me
+## <img src="https://raw.githubusercontent.com/kesuvyshnavi/kesuvyshnavi/main/art/icons/send.svg" width="26" height="26" align="absmiddle" alt="" /> Connect With Me
 
 <div align="center">
   <a href="https://www.linkedin.com/in/vyshnavi-kesu-361073378"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2b0b4f" alt="LinkedIn" /></a>
